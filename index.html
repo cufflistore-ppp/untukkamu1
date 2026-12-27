@@ -1,236 +1,99 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>𝓤𝓷𝓽𝓾𝓴 𝓚𝓪𝓶𝓾 — Buat Sesuatu yang Spesial</title>
-  <meta name="description" content="Buat project digital yang spesial untuk seseorang. Template gratis & berbayar, mudah dibagikan lewat link.">
-  
-  <!-- Fonts -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09111f">
+  <meta name="description" content="RAFYAN — Developer yang membangun website dan pengalaman digital.">
+  <title>RAFYAN — Developer Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  
-  <!-- Styles -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <script>
-  (function(){
-    try {
-      if (localStorage.getItem('uk_authed') !== '1') {
-        location.replace('login.html');
-      }
-    } catch (e) {}
-  })();
-  </script>
-
 </head>
 <body>
-  <!-- Page Loader -->
-  <div id="page-loader">
-    <div class="loader-spinner"></div>
-  <script>
-  (function(){
-    try {
-      var t = localStorage.getItem('uk_theme') || 'dark';
-      document.documentElement.setAttribute('data-theme', t);
-    } catch(e) {}
-    function h(){ var l=document.getElementById('page-loader'); if(l) l.classList.add('hidden'); }
-    if (document.readyState === 'complete' || document.readyState === 'interactive') setTimeout(h, 0);
-    document.addEventListener('DOMContentLoaded', h);
-    window.addEventListener('load', h);
-    setTimeout(h, 1500);
-  })();
-  </script>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar glass">
+    <a class="brand" href="#home" aria-label="RAFYAN home"><span class="brand-mark">R</span><span>RAFYAN<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false"><span></span><span></span></button>
+    <nav id="nav">
+      <a href="#about">Tentang</a><a href="#works">Karya</a><a href="#support">Support</a><a href="#socials">Sosial media</a>
+      <a class="nav-cta" href="#works">Lihat karya <span>↗</span></a>
+    </nav>
+  </header>
 
-    <div class="loader-text">𝓤𝓷𝓽𝓾𝓴 𝓚𝓪𝓶𝓾</div>
-  </div>
-
-  <!-- Top Bar -->
-  <div class="top-bar">
-    <div class="top-bar-left"><img src="logo.jpg" alt="Logo" class="top-bar-logo"><a href="index.html" class="top-bar-brand" data-nav>𝓤𝓷𝓽𝓾𝓴 𝓚𝓪𝓶𝓾</a></div>
-    <button class="theme-toggle" aria-label="Ganti tema"><i class="fa-solid fa-moon"></i></button>
-  </div>
-
-  <!-- Bottom Navbar -->
-  <nav class="navbar">
-    <div class="navbar-inner">
-      <div class="nav-links">
-        <a href="template.html" class="nav-link" data-nav><i class="fa-solid fa-file"></i><span>Template</span></a>
-        <a href="proyek.html" class="nav-link" data-nav><i class="fa-solid fa-folder"></i><span>Proyek</span></a>
-        <a href="index.html" class="nav-link active" data-nav><i class="fa-solid fa-house"></i><span>Beranda</span></a>
-        <a href="about.html" class="nav-link" data-nav><i class="fa-solid fa-circle-info"></i><span>Tentang</span></a>
-        <a href="profile.html" class="nav-link" data-nav><i class="fa-solid fa-user"></i><span>Saya</span></a>
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> DEVELOPER • CREATIVE BUILDER</div>
+        <h1>Membangun ide<br>menjadi <span class="gradient-text">digital.</span></h1>
+        <p class="hero-lead">Halo, saya <strong>Rafyan</strong>. Saya suka merancang dan membangun website serta pengalaman digital yang fungsional, menarik, dan mudah digunakan.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#works">Jelajahi karya <span>↗</span></a><a class="text-link" href="#about">Kenali saya <span>↓</span></a></div>
+        <div class="hero-meta"><span>BASED IN INDONESIA</span><span class="meta-line"></span><span>BUILDING WITH CURIOSITY</span></div>
       </div>
-    </div>
-  </nav>
+      <div class="hero-visual">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="profile-frame glass">
+          <div class="profile-top"><span>PROFILE / 001</span><span class="live-indicator">● ONLINE</span></div>
+          <div class="portrait-wrap"><img src="assets/rafyan-profile.jpg" alt="Foto profil Rafyan"></div>
+          <div class="profile-bottom"><div><strong>RAFYAN</strong><small>Developer & Digital Creator</small></div><span class="profile-arrow">↗</span></div>
+        </div>
+        <div class="float-chip chip-top glass"><span class="chip-icon">✳</span> Ideas into reality</div>
+        <div class="float-chip chip-bottom glass"><span class="chip-icon">⌘</span> Web • Design • Build</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
 
-  <!-- Main Content -->
-  <main class="page-content">
-    <div class="container">
-      
-      <!-- Hero Banner Slider — rasio 2,73:1, ujung pill, loop dari Selamat Datang -->
-      <section class="hero">
-        <div class="hero-slider" id="heroSlider">
-          <div class="hero-slide active" style="background-image: url('banner-1-selamat-datang.jpg');" role="img" aria-label="Selamat datang di Untuk Kamu"></div>
-          <div class="hero-slide" style="background-image: url('banner-2-pesan.jpg');" role="img" aria-label="Punya sesuatu untuk disampaikan"></div>
-          <div class="hero-slide" style="background-image: url('banner-3-momen.jpg');" role="img" aria-label="Setiap momen punya ceritanya"></div>
-          <div class="hero-slide" style="background-image: url('banner-4-siapa-saja.jpg');" role="img" aria-label="Untuk siapa saja yang berarti"></div>
-          <div class="hero-slide" style="background-image: url('banner-5-buat-sesuatu.jpg');" role="img" aria-label="Buat sesuatu yang berarti"></div>
-        </div>
-        <div class="hero-dots" id="heroDots">
-          <span class="hero-dot active" data-index="0"></span>
-          <span class="hero-dot" data-index="1"></span>
-          <span class="hero-dot" data-index="2"></span>
-          <span class="hero-dot" data-index="3"></span>
-          <span class="hero-dot" data-index="4"></span>
-        </div>
-      </section>
+    <section class="section-wrap about-section" id="about">
+      <div class="section-kicker">01 / ABOUT</div>
+      <div class="section-heading"><h2>Di balik layar<br><span class="muted">ada rasa ingin tahu.</span></h2><p>Saya percaya karya digital yang bagus bukan cuma terlihat keren, tetapi juga punya tujuan dan nyaman dipakai.</p></div>
+      <div class="about-grid">
+        <article class="glass about-card"><div class="card-symbol">⌘</div><h3>What I do</h3><p>Mengembangkan website, menyusun antarmuka, dan mengubah ide menjadi produk digital yang bisa digunakan.</p></article>
+        <article class="glass about-card"><div class="card-symbol">✳</div><h3>How I work</h3><p>Eksplorasi ide, mencoba pendekatan baru, lalu memperbaiki detail berdasarkan kebutuhan proyek.</p></article>
+        <article class="glass about-card"><div class="card-symbol">↗</div><h3>My direction</h3><p>Terus belajar, membangun pengalaman, dan menghasilkan karya yang semakin matang dari waktu ke waktu.</p></article>
+      </div>
+    </section>
 
-      <!-- Intro -->
-      <section class="section text-center intro-block">
-        <h2 class="intro-heading">Platform untuk membuat project personal yang cantik</h2>
-        <p class="intro-sub">
-          Pilih template, edit sesuai keinginan, lalu bagikan lewat link permanen.
-          Cocok untuk pacar, bestie, sahabat, keluarga, surat, dan momen spesial. 200-an template · gratis sampai premium video.
-        </p>
-      </section>
+    <section class="section-wrap works-section" id="works">
+      <div class="section-kicker">02 / SELECTED WORKS</div>
+      <div class="works-heading"><div><h2>Karya yang<br><span class="muted">pernah dibangun.</span></h2></div><p>Beberapa proyek pilihan. Setiap proyek punya cerita, tujuan, dan prosesnya sendiri.</p></div>
+      <div class="project-grid">
+        <article class="project-card glass">
+          <div class="project-art project-blue"><div class="mock-window"><div class="mock-bar"><i></i><i></i><i></i><span>CUFFLI ALL GAME</span></div><div class="mock-content"><b>GAME<br>MARKETPLACE.</b><div class="mock-pills"><i></i><i></i><i></i></div><div class="mock-products"><span></span><span></span><span></span></div></div></div><span class="art-index">PROJECT / 01</span></div>
+          <div class="project-info"><div><span class="project-type">WEB MARKETPLACE</span><h3>CUFFLI ALL GAME</h3><p>Konsep marketplace digital untuk jual beli, rental, dan layanan akun game dengan fokus pada pengalaman pengguna.</p></div><a class="round-arrow" href="#support" aria-label="Tanya tentang proyek Cuffli">↗</a></div>
+          <div class="tag-row"><span>Web Design</span><span>Frontend</span><span>E-commerce</span></div>
+        </article>
+        <article class="project-card glass">
+          <div class="project-art project-gold"><div class="nd-logo">ND<span>_</span></div><div class="nd-caption">NAILONG<br><b>DIGITAL</b></div><span class="art-index">PROJECT / 02</span><div class="nd-orb"></div></div>
+          <div class="project-info"><div><span class="project-type">DIGITAL BRAND / WEB</span><h3>NAILONG DIGITAL</h3><p>Identitas dan pengalaman website untuk brand layanan digital, dengan karakter visual yang tegas dan modern.</p></div><a class="round-arrow" href="#support" aria-label="Tanya tentang proyek Nailong Digital">↗</a></div>
+          <div class="tag-row"><span>Branding</span><span>Web Design</span><span>Digital Service</span></div>
+        </article>
+      </div>
+      <p class="works-note"><span>✳</span> Ini adalah cuplikan portofolio. Detail dan tautan demo dapat ditambahkan saat proyek siap dipublikasikan.</p>
+    </section>
 
-      <!-- Recommended Templates -->
-      <section class="section">
-        <div class="section-title">
-          <i class="fa-solid fa-star"></i>
-          <h2>Template Rekomendasi</h2>
-        </div>
-        <div class="grid grid-3" id="recommendedTemplates">
-          <!-- Populated by JS -->
-          <div class="card template-card card-glow">
-            <div class="template-thumb">
-              <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=600&q=80" alt="Untuk Kamu" loading="lazy">
-              <span class="template-badge badge-free">Gratis</span>
-            </div>
-            <div class="template-body">
-              <h3 class="template-name">Untuk Kamu</h3>
-              <p class="template-desc">Template personal dengan foto, pesan, dan animasi elegan.</p>
-              <div class="template-meta">
-                <span class="template-price">Gratis</span>
-              </div>
-              <div class="template-actions">
-                <a href="detail.html?id=untuk-kamu" class="btn btn-secondary btn-sm" data-nav><i class="fa-solid fa-eye"></i> Preview</a>
-                <a href="detail.html?id=untuk-kamu" class="btn btn-primary btn-sm" data-nav><i class="fa-solid fa-plus"></i> Gunakan</a>
-              </div>
-            </div>
-          </div>
-          
-          <div class="card template-card card-glow">
-            <div class="template-thumb">
-              <img src="https://images.unsplash.com/photo-1464349153735-7db55fd30e4e?w=600&q=80" alt="Ulang Tahun" loading="lazy">
-              <span class="template-badge badge-free">Gratis</span>
-            </div>
-            <div class="template-body">
-              <h3 class="template-name">Ulang Tahun</h3>
-              <p class="template-desc">Ucapan ulang tahun interaktif dengan foto dan animasi confetti.</p>
-              <div class="template-meta">
-                <span class="template-price">Gratis</span>
-              </div>
-              <div class="template-actions">
-                <a href="detail.html?id=ulang-tahun" class="btn btn-secondary btn-sm" data-nav><i class="fa-solid fa-eye"></i> Preview</a>
-                <a href="detail.html?id=ulang-tahun" class="btn btn-primary btn-sm" data-nav><i class="fa-solid fa-plus"></i> Gunakan</a>
-              </div>
-            </div>
-          </div>
-          
-          <div class="card template-card card-glow">
-            <div class="template-thumb">
-              <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=600&q=80" alt="Nembak" loading="lazy">
-              <span class="template-badge badge-paid">Berbayar</span>
-            </div>
-            <div class="template-body">
-              <h3 class="template-name">Nembak</h3>
-              <p class="template-desc">Template interaktif playful untuk menyatakan perasaan.</p>
-              <div class="template-meta">
-                <span class="template-price">Rp5.000</span>
-              </div>
-              <div class="template-actions">
-                <a href="detail.html?id=nembak" class="btn btn-secondary btn-sm" data-nav><i class="fa-solid fa-eye"></i> Preview</a>
-                <a href="detail.html?id=nembak" class="btn btn-primary btn-sm" data-nav><i class="fa-solid fa-cart-shopping"></i> Beli</a>
-              </div>
-            </div>
-          </div>
-        </div>
-        
-        <div class="text-center mt-3">
-          <a href="template.html" class="btn btn-outline" data-nav>
-            <i class="fa-solid fa-file"></i> Lihat Semua Template
-          </a>
-        </div>
-      </section>
+    <section class="section-wrap support-section" id="support">
+      <div class="support-panel glass">
+        <div class="section-kicker">03 / SUPPORT</div>
+        <div class="support-content"><div><h2>Dukung perjalanan<br><span class="gradient-text">berkarya.</span></h2><p>Setiap dukungan berarti banyak dan membantu saya terus belajar, bereksperimen, serta membangun karya digital berikutnya.</p></div><a class="button button-primary" href="mailto:hello@rafyan.dev?subject=Support%20Rafyan">Kirim dukungan <span>↗</span></a></div>
+        <div class="support-foot"><span>THANK YOU FOR BEING PART OF THE JOURNEY</span><span>— RAFYAN</span></div>
+      </div>
+    </section>
 
-      <!-- Features -->
-      <section class="section">
-        <div class="section-title">
-          <i class="fa-solid fa-sparkles"></i>
-          <h2>Kenapa 𝓤𝓷𝓽𝓾𝓴 𝓚𝓪𝓶𝓾?</h2>
-        </div>
-        <div class="grid grid-3">
-          <div class="card" style="padding: 1.5rem; text-align: center;">
-            <i class="fa-solid fa-palette" style="font-size: 2rem; margin-bottom: 0.8rem; background: var(--gradient-main); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"></i>
-            <h3>Mudah Diedit</h3>
-            <p>Ubah teks, warna, foto, dan animasi sesuai keinginanmu.</p>
-          </div>
-          <div class="card" style="padding: 1.5rem; text-align: center;">
-            <i class="fa-solid fa-link" style="font-size: 2rem; margin-bottom: 0.8rem; background: var(--gradient-main); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"></i>
-            <h3>Link Permanen</h3>
-            <p>Setiap project mendapat kode unik dan link yang bisa dibagikan.</p>
-          </div>
-          <div class="card" style="padding: 1.5rem; text-align: center;">
-            <i class="fa-solid fa-mobile-screen" style="font-size: 2rem; margin-bottom: 0.8rem; background: var(--gradient-main); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"></i>
-            <h3>Responsif</h3>
-            <p>Tampil sempurna di HP, tablet, laptop, maupun PC.</p>
-          </div>
-        </div>
-      </section>
-
-    </div>
+    <section class="section-wrap socials-section" id="socials">
+      <div class="section-kicker">04 / FIND ME</div>
+      <div class="socials-heading"><h2>Terhubung<br><span class="muted">di luar website.</span></h2><p>Ikuti perjalanan, lihat update, atau hubungi saya melalui platform sosial.</p></div>
+      <div class="social-grid">
+        <!-- Ganti href="#" dengan tautan akun sosial media asli milikmu. -->
+        <a class="social-link glass" href="#" target="_blank" rel="noopener"><span class="social-icon">◎</span><span><b>Instagram</b><small>@username</small></span><span class="social-arrow">↗</span></a>
+        <a class="social-link glass" href="#" target="_blank" rel="noopener"><span class="social-icon">♪</span><span><b>TikTok</b><small>@username</small></span><span class="social-arrow">↗</span></a>
+        <a class="social-link glass" href="#" target="_blank" rel="noopener"><span class="social-icon">◉</span><span><b>GitHub</b><small>github.com/username</small></span><span class="social-arrow">↗</span></a>
+        <a class="social-link glass" href="#" target="_blank" rel="noopener"><span class="social-icon">✉</span><span><b>Email</b><small>Tambahkan email</small></span><span class="social-arrow">↗</span></a>
+      </div>
+    </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="footer-inner">
-      <div>
-        <div class="footer-brand">𝓤𝓷𝓽𝓾𝓴 𝓚𝓪𝓶𝓾</div>
-        <p style="font-size: 0.9rem; color: var(--text-secondary);">Buat sesuatu yang spesial untuk seseorang.</p>
-      </div>
-      <div class="footer-links">
-        <h4 style="margin-bottom: 0.7rem;">Navigasi</h4>
-        <a href="template.html" data-nav>Template</a>
-        <a href="proyek.html" data-nav>Proyek Saya</a>
-        <a href="about.html" data-nav>Tentang</a>
-        <a href="profile.html" data-nav>Akun Saya</a>
-      </div>
-      <div class="footer-links">
-        <h4 style="margin-bottom: 0.7rem;">Bantuan</h4>
-        <a href="topup.html" data-nav>Top Up Saldo</a>
-        <a href="about.html" data-nav>Kebijakan</a>
-        <a href="about.html" data-nav>Kontak</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      &copy; 2026 𝓤𝓷𝓽𝓾𝓴 𝓚𝓪𝓶𝓾. All rights reserved.
-    </div>
-  </footer>
-
-  <!-- Firebase SDK -->
-  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-storage-compat.js"></script>
-  
-  <script src="firebase-config.js"></script>
-  <script src="auth.js"></script>
-  <script src="products.js"></script>
-  <script src="index.js"></script>
+  <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">R</span><span>RAFYAN<span class="brand-dot">.</span></span></a><span>DESIGNED & BUILT WITH CURIOSITY.</span><a href="#home">BACK TO TOP ↑</a><small>© <span id="year"></span> RAFYAN. ALL RIGHTS RESERVED.</small></footer>
+  <script src="script.js"></script>
 </body>
 </html>
