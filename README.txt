@@ -1,19 +1,18 @@
-RAFYAN — Developer Portfolio
+RAFYAN PORTFOLIO — VERSION 2
 
-CARA MENJALANKAN
+CARA MELIHAT:
 1. Ekstrak ZIP.
-2. Buka folder rafyan-portfolio.
-3. Klik dua kali index.html atau buka dengan browser.
+2. Buka folder rafyan-portfolio-v2.
+3. Buka index.html di browser.
 
-FILE
-- index.html              Struktur halaman
-- style.css               Tampilan liquid-glass transparan dan responsif
-- script.js               Navigasi mobile dan tahun otomatis
-- assets/rafyan-profile.jpg Foto profil yang diberikan
+FITUR:
+- Efek Liquid Glass yang lebih terlihat: panel transparan, blur kaca, highlight dan border reflektif.
+- Latar belakang aurora berlapis dengan animasi lembut, grid glow, dan grain.
+- Animasi reveal saat bagian teks/kartu masuk ke layar ketika scroll.
+- Foto siluet yang diberikan dipakai sebagai PNG transparan (background putih dihapus).
+- Dua proyek berdampingan pada desktop dan tersusun untuk layar HP.
+- Navigasi mobile.
 
-SEBELUM DIPUBLIKASIKAN
-- Ganti tautan # dan @username di bagian Sosial Media dengan akun asli.
-- Ganti alamat email pada tombol Support dengan email/tautan dukungan milikmu.
-- Tambahkan tautan demo proyek jika sudah tersedia.
-
-Website dibuat dengan HTML, CSS, dan JavaScript biasa; tidak membutuhkan framework atau build tools.
+SEBELUM ONLINE:
+Ganti tautan placeholder #, @username, dan email support dengan akun/tautan asli.
+Dibuat menggunakan HTML, CSS, dan JavaScript biasa tanpa build tools.
