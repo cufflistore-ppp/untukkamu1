@@ -1,97 +1,100 @@
 <!doctype html>
 <html lang="id">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0b0b12"><meta name="description" content="RAFYAN — Developer Portfolio">
-<title>RAFYAN — Digital Creator</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#11131b">
+<title>RAFYAN — Portofolio Pengembang</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="scene"><div class="aurora aurora-a"></div><div class="aurora aurora-b"></div><div class="aurora aurora-c"></div><div class="grid-glow"></div><div class="grain"></div></div>
-<header class="nav glass">
- <a class="logo" href="#home"><span class="logo-icon">R</span><span>RAFYAN<span class="lime">.</span></span></a>
- <button class="hamburger" id="hamburger" aria-label="Buka menu"><i></i><i></i></button>
- <nav id="menu"><a href="#about">Tentang</a><a href="#works">Karya</a><a href="#support">Support</a><a href="#socials">Sosial media</a><a class="nav-button" href="#works">Explore <b>↗</b></a></nav>
+<div class="background" aria-hidden="true"><span class="glow glow-one"></span><span class="glow glow-two"></span><span class="glow glow-three"></span><div class="grid"></div><div class="noise"></div></div>
+<header class="navbar glass">
+ <a class="brand" href="#beranda"><span class="brand-mark">R</span><span>RAFYAN<span class="dot">.</span></span></a>
+ <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi"><span></span><span></span></button>
+ <nav id="navLinks"><a href="#tentang">Tentang</a><a href="#karya">Karya</a><a href="#dukungan">Dukungan</a><a href="#sosial">Sosial</a><a class="nav-cta" href="#karya">Jelajahi <b>↗</b></a></nav>
 </header>
-
 <main>
-<section class="hero wrap" id="home">
- <div class="hero-copy reveal">
-  <div class="eyebrow"><span class="pulse"></span> INDEPENDENT DEVELOPER <span class="eyebrow-line"></span> INDONESIA</div>
-  <h1>Ideas become<br><span class="gradient">digital reality.</span></h1>
-  <p class="intro">Saya <b>Rafyan</b> — developer yang senang mengubah ide menjadi website dan pengalaman digital yang punya karakter.</p>
-  <div class="hero-buttons"><a class="btn-primary" href="#works">Lihat karya <span>↗</span></a><a class="btn-quiet" href="#about">Kenali saya <span>↓</span></a></div>
-  <div class="hero-stats"><div><b>01</b><small>CURIOUS MIND</small></div><div><b>02</b><small>CREATIVE BUILD</small></div><div><b>∞</b><small>ALWAYS LEARNING</small></div></div>
+<section class="hero wrap" id="beranda">
+ <div class="hero-text">
+  <div class="eyebrow reveal"><i></i> PENGEMBANG WEB · INDONESIA</div>
+  <h1 class="reveal">Membangun ide,<br><span>menjadi nyata.</span></h1>
+  <p class="hero-desc reveal">Halo, saya <b>Rafyan</b>. Saya senang merancang dan membangun pengalaman digital — dari ide sederhana hingga website yang siap digunakan.</p>
+  <div class="hero-actions reveal"><a class="button button-main" href="#karya">Lihat karya <span>↗</span></a><a class="button button-text" href="#tentang">Kenali saya <span>↓</span></a></div>
+  <div class="hero-meta reveal"><div><b>01</b><span>TERUS BELAJAR</span></div><div><b>02</b><span>TERUS BERKARYA</span></div><div><b>∞</b><span>TERUS BERKEMBANG</span></div></div>
  </div>
- <div class="hero-stage reveal">
-  <div class="stage-ring ring-one"></div><div class="stage-ring ring-two"></div><div class="stage-orb"></div>
-  <div class="portrait-glass glass">
-   <div class="portrait-head"><span>PERSONAL PROFILE</span><span class="live"><i></i> AVAILABLE</span></div>
-   <div class="portrait"><img src="assets/rafyan-silhouette.png" alt="Siluet profil Rafyan"></div>
-   <div class="portrait-foot"><div><b>RAFYAN</b><small>Developer / Digital Creator</small></div><span class="signature">R<span>.</span></span></div>
+ <div class="hero-visual reveal">
+  <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+  <div class="photo-card glass">
+   <div class="photo-top"><span>PROFIL SAYA</span><span class="available"><i></i> TERBUKA UNTUK KOLABORASI</span></div>
+   <div class="photo-window"><img src="assets/foto-rafyan.jpg" alt="Foto profil Rafyan"></div>
+   <div class="photo-caption"><div><strong>RAFYAN</strong><small>Pengembang Web · Kreator Digital</small></div><span class="monogram">R<span>.</span></span></div>
   </div>
-  <div class="float-card float-left glass"><span class="float-symbol">✳</span><span><b>Build with purpose</b><small>Not just pixels</small></span></div>
-  <div class="float-card float-right glass"><span class="float-symbol">⌘</span><span><b>Web developer</b><small>Ideas in progress</small></span></div>
+  <div class="floating-note note-left glass"><span>✳</span><div><b>Dibuat dengan tujuan</b><small>Setiap detail punya alasan</small></div></div>
+  <div class="floating-note note-right glass"><span>⌘</span><div><b>Ide menjadi karya</b><small>Selangkah demi selangkah</small></div></div>
  </div>
- <div class="hero-bottom"><span>SCROLL TO DISCOVER</span><div class="scroll-line"></div><span>PORTFOLIO — 2026</span></div>
+ <div class="scroll-hint"><span>GULIR UNTUK MELIHAT</span><i></i><span>PORTOFOLIO RAFYAN</span></div>
 </section>
 
-<section class="wrap section about" id="about">
- <div class="section-top reveal"><span class="number">01 / ABOUT ME</span><span class="top-line"></span><span class="micro">A LITTLE INTRODUCTION</span></div>
- <div class="section-title reveal"><h2>Not just making websites.<br><em>Making ideas happen.</em></h2><p>Berawal dari rasa penasaran, berkembang lewat proses mencoba, gagal, belajar, dan membangun lagi.</p></div>
- <div class="about-panels">
-  <article class="glass info-panel reveal"><span class="panel-icon">⌘</span><span class="panel-no">01</span><h3>What I create</h3><p>Website, tampilan antarmuka, dan solusi digital yang disusun sesuai kebutuhan sebuah ide atau brand.</p></article>
-  <article class="glass info-panel reveal"><span class="panel-icon">✳</span><span class="panel-no">02</span><h3>My approach</h3><p>Mengutamakan fungsi, tampilan yang punya karakter, dan pengalaman yang nyaman saat digunakan.</p></article>
-  <article class="glass info-panel reveal"><span class="panel-icon">↗</span><span class="panel-no">03</span><h3>Always evolving</h3><p>Terus mengeksplorasi teknologi dan meningkatkan kualitas setiap karya dari proses ke proses.</p></article>
+<section class="section wrap" id="tentang">
+ <div class="section-kicker reveal"><span>01 / TENTANG SAYA</span><i></i><small>SEDIKIT CERITA</small></div>
+ <div class="section-heading reveal"><h2>Bukan sekadar membuat web.<br><em>Tapi mewujudkan gagasan.</em></h2><p>Saya percaya karya yang baik lahir dari rasa ingin tahu, proses mencoba, dan kemauan untuk terus memperbaiki diri.</p></div>
+ <div class="about-grid">
+  <article class="glass about-card reveal"><span class="card-symbol">⌘</span><small>01</small><h3>Yang saya bangun</h3><p>Website, antarmuka, dan berbagai kebutuhan digital yang disesuaikan dengan tujuan sebuah proyek.</p></article>
+  <article class="glass about-card reveal"><span class="card-symbol">✳</span><small>02</small><h3>Cara saya berkarya</h3><p>Mengutamakan fungsi, tampilan yang nyaman, serta detail yang membuat sebuah produk terasa lebih matang.</p></article>
+  <article class="glass about-card reveal"><span class="card-symbol">↗</span><small>03</small><h3>Terus berkembang</h3><p>Belajar teknologi baru, menerima masukan, dan menjadikan setiap proyek sebagai pengalaman berharga.</p></article>
  </div>
 </section>
 
-<section class="wrap section works" id="works">
- <div class="section-top reveal"><span class="number">02 / SELECTED WORKS</span><span class="top-line"></span><span class="micro">MADE WITH CURIOSITY</span></div>
- <div class="section-title reveal"><h2>Selected<br><em>creations.</em></h2><p>Dua proyek pilihan yang menjadi bagian dari perjalanan membangun produk digital.</p></div>
- <div class="projects">
-  <article class="project glass reveal">
-   <div class="project-visual visual-market">
-    <div class="visual-label">DIGITAL MARKETPLACE <span>01</span></div>
-    <div class="market-ui"><div class="market-nav"><b>CUFFLI<span>+</span></b><small>HOME　 PRODUCTS　 RENTAL</small><i>⌕</i></div><div class="market-hero"><small>YOUR GAME, YOUR CHOICE</small><b>LEVEL UP<br>YOUR GAME.</b><div class="market-pills"><i></i><i></i><i></i></div></div><div class="market-items"><i></i><i></i><i></i></div></div>
-    <div class="visual-glow"></div>
+<section class="section wrap" id="karya">
+ <div class="section-kicker reveal"><span>02 / KARYA PILIHAN</span><i></i><small>PROYEK YANG SAYA BANGUN</small></div>
+ <div class="section-heading"><h2 class="reveal">Beberapa hal yang<br><em>pernah saya kerjakan.</em></h2><p class="reveal">Dua proyek pilihan dari perjalanan saya mengeksplorasi dunia digital.</p></div>
+ <div class="work-grid">
+  <article class="work-card glass reveal">
+   <div class="work-preview preview-cuffli">
+    <div class="preview-top"><span>CUFFLI ALL GAME</span><span>PROYEK 01</span></div>
+    <div class="mock-store">
+     <div class="mock-nav"><b>CUFFLI<span>+</span></b><span>BERANDA　 PRODUK　 RENTAL</span><i>⌕</i></div>
+     <div class="mock-copy"><small>JELAJAHI DUNIA GAME</small><strong>LEVEL UP<br>PERMAINANMU.</strong><span class="mock-chip">LIHAT PRODUK ↗</span></div>
+     <div class="mock-products"><i></i><i></i><i></i></div>
+    </div>
    </div>
-   <div class="project-details"><div><span class="category">WEB / E-COMMERCE</span><h3>CUFFLI ALL GAME</h3><p>Konsep marketplace untuk jual beli, rental, dan layanan akun game dengan fokus pada navigasi yang praktis.</p></div><a class="circle-link" href="#support" aria-label="Tanya proyek Cuffli">↗</a></div>
-   <div class="tags"><span>Frontend</span><span>UI Design</span><span>Marketplace</span></div>
+   <div class="work-info"><div><span class="work-type">WEBSITE · PASAR DIGITAL</span><h3>CUFFLI ALL GAME</h3><p>Konsep marketplace untuk jual beli, rental, dan layanan akun game dengan navigasi yang praktis.</p></div><a class="round-arrow" href="#dukungan" aria-label="Tanyakan tentang proyek Cuffli">↗</a></div>
+   <div class="work-tags"><span>Antarmuka</span><span>Pengembangan Web</span><span>Marketplace</span></div>
   </article>
-  <article class="project glass reveal">
-   <div class="project-visual visual-nailong">
-    <div class="visual-label">DIGITAL BRAND <span>02</span></div><div class="nailong-art"><div class="nailong-orbit"></div><b>ND<span>.</span></b><small>NAILONG DIGITAL</small></div><div class="visual-glow"></div>
+  <article class="work-card glass reveal">
+   <div class="work-preview preview-nailong">
+    <div class="preview-top"><span>NAILONG DIGITAL</span><span>PROYEK 02</span></div>
+    <div class="nd-showcase"><div class="nd-orbit"></div><strong>ND<span>.</span></strong><small>NAILONG DIGITAL</small><div class="nd-caption">IDENTITAS DIGITAL</div></div>
    </div>
-   <div class="project-details"><div><span class="category">BRANDING / WEB</span><h3>NAILONG DIGITAL</h3><p>Identitas dan konsep website layanan digital dengan visual tegas, sederhana, dan mudah dikenali.</p></div><a class="circle-link" href="#support" aria-label="Tanya proyek Nailong Digital">↗</a></div>
-   <div class="tags"><span>Brand Identity</span><span>Web Design</span><span>Digital Service</span></div>
+   <div class="work-info"><div><span class="work-type">IDENTITAS · LAYANAN DIGITAL</span><h3>NAILONG DIGITAL</h3><p>Konsep identitas dan website layanan digital dengan karakter visual yang tegas dan mudah dikenali.</p></div><a class="round-arrow" href="#dukungan" aria-label="Tanyakan tentang proyek Nailong Digital">↗</a></div>
+   <div class="work-tags"><span>Identitas Merek</span><span>Desain Web</span><span>Layanan Digital</span></div>
   </article>
  </div>
- <div class="project-note reveal"><span>✳</span> Project previews — detail demo dan tautan live bisa ditambahkan saat siap dipublikasikan.</div>
+ <p class="work-footnote reveal"><span>✳</span> Pratinjau ini merupakan gambaran proyek. Tautan demo dapat ditambahkan saat sudah siap dibagikan.</p>
 </section>
 
-<section class="wrap support section" id="support">
- <div class="support-box glass reveal">
-  <div class="section-top"><span class="number">03 / SUPPORT THE JOURNEY</span><span class="top-line"></span><span class="micro">MUCH APPRECIATED</span></div>
-  <div class="support-content"><div><h2>Good things grow<br><em>with support.</em></h2><p>Terima kasih sudah menjadi bagian dari perjalanan Rafyan. Dukunganmu membantu saya terus belajar, bereksperimen, dan menciptakan karya berikutnya.</p></div><a class="btn-primary" href="mailto:hello@rafyan.dev?subject=Support%20Rafyan">Send support <span>↗</span></a></div>
-  <div class="support-bottom"><span>DEEPLY GRATEFUL — THANK YOU.</span><span>RAFYAN © 2026</span></div>
+<section class="section wrap" id="dukungan">
+ <div class="support-panel glass reveal">
+  <div class="section-kicker"><span>03 / DUKUNGAN</span><i></i><small>TERIMA KASIH BANYAK</small></div>
+  <div class="support-body"><div><h2>Dukungan kecil,<br><em>arti yang besar.</em></h2><p>Terima kasih sudah meluangkan waktu untuk melihat karya saya. Jika kamu ingin mendukung perjalanan ini, setiap dukungan akan sangat berarti untuk proses belajar dan karya-karya berikutnya.</p></div><a class="button button-main" href="mailto:rafyan@example.com?subject=Dukungan%20untuk%20Rafyan">Berikan dukungan <span>↗</span></a></div>
+  <div class="support-bottom"><span>TERIMA KASIH SUDAH MENJADI BAGIAN DARI PERJALANAN INI.</span><span>RAFYAN © 2026</span></div>
  </div>
 </section>
 
-<section class="wrap section socials" id="socials">
- <div class="section-top reveal"><span class="number">04 / SOCIAL CONNECTION</span><span class="top-line"></span><span class="micro">LET'S CONNECT</span></div>
- <div class="section-title reveal"><h2>Find me<br><em>somewhere online.</em></h2><p>Tempat berbagi proses, update terbaru, dan ruang untuk saling terhubung.</p></div>
- <div class="social-list">
-  <!-- Ganti #, @username, dan email dengan akun asli sebelum website dipublikasikan. -->
-  <a class="social glass reveal" href="#" target="_blank" rel="noopener"><span class="social-logo">◎</span><span><b>Instagram</b><small>@username</small></span><span class="social-go">↗</span></a>
-  <a class="social glass reveal" href="#" target="_blank" rel="noopener"><span class="social-logo">♪</span><span><b>TikTok</b><small>@username</small></span><span class="social-go">↗</span></a>
-  <a class="social glass reveal" href="#" target="_blank" rel="noopener"><span class="social-logo">⌘</span><span><b>GitHub</b><small>github.com/username</small></span><span class="social-go">↗</span></a>
-  <a class="social glass reveal" href="mailto:hello@rafyan.dev"><span class="social-logo">✉</span><span><b>Email</b><small>Tambahkan email aktif</small></span><span class="social-go">↗</span></a>
+<section class="section wrap" id="sosial">
+ <div class="section-kicker reveal"><span>04 / TEMUKAN SAYA</span><i></i><small>TERHUBUNG DI MEDIA SOSIAL</small></div>
+ <div class="social-heading reveal"><h2>Mari tetap<br><em>terhubung.</em></h2><p>Ikuti perjalanan, proses, dan karya terbaru saya melalui media sosial.</p></div>
+ <div class="social-icons reveal">
+  <!-- Ganti alamat tautan dengan akun asli. Ikon sengaja ditampilkan tanpa tulisan. -->
+  <a class="social-icon glass" href="#" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="fill" cx="18" cy="6" r="1"/></svg></a>
+  <a class="social-icon glass" href="#" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24"><path d="M14 3v11.2a4.2 4.2 0 1 1-3.4-4.1M14 3c.5 3.1 2.2 4.8 5.2 5.1"/></svg></a>
+  <a class="social-icon glass" href="#" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24"><path d="M9 19c-4.5 1.5-4.5-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-1-2.7c3.3-.4 6.8-1.6 6.8-7.2a5.6 5.6 0 0 0-1.5-3.9 5.2 5.2 0 0 0-.1-3.9S18 0 15 2.3a13.5 13.5 0 0 0-7 0C5 0 3.8.4 3.8.4a5.2 5.2 0 0 0-.1 3.9 5.6 5.6 0 0 0-1.5 3.9c0 5.6 3.5 6.8 6.8 7.2a3.4 3.4 0 0 0-1 2.7V22"/></svg></a>
+  <a class="social-icon glass" href="mailto:rafyan@example.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></a>
  </div>
 </section>
 </main>
-<footer class="wrap footer"><a class="logo" href="#home"><span class="logo-icon">R</span><span>RAFYAN<span class="lime">.</span></span></a><span>DESIGNED TO KEEP EVOLVING.</span><a href="#home">BACK TO TOP ↑</a><small>© <span id="year"></span> RAFYAN. ALL RIGHTS RESERVED.</small></footer>
+<footer class="footer wrap"><a class="brand" href="#beranda"><span class="brand-mark">R</span><span>RAFYAN<span class="dot">.</span></span></a><span class="footer-motto">DIBANGUN DENGAN RASA INGIN TAHU.</span><a href="#beranda">KEMBALI KE ATAS ↑</a><small>© <span id="year"></span> RAFYAN. HAK CIPTA DILINDUNGI.</small></footer>
 <script src="script.js"></script>
 </body></html>
