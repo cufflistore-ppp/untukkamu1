@@ -20,3 +20,37 @@
 .photo-window{background:radial-gradient(ellipse at 50% 28%,rgba(231,211,164,.18),rgba(54,49,39,.26) 60%,rgba(16,15,12,.3));}
 .photo-window img{object-fit:contain;object-position:center bottom;filter:drop-shadow(0 12px 24px rgba(0,0,0,.22))}
 .hero h1 span{background:linear-gradient(100deg,#f2dfb6,#e8d3a4 58%,#cbb98e);background-clip:text;-webkit-background-clip:text;color:transparent}
+
+/* RAFYAN V5 — mempertahankan palet hangat V4, memperjelas foto dan menu kaca */
+.brand,.brand:visited,.brand:hover{color:#f2e7d2;text-decoration:none}
+.brand>span:last-child{color:#f2e7d2}
+.brand .dot{color:#e8d3a4}
+.photo-window{
+  background:linear-gradient(145deg,rgba(235,222,194,.94),rgba(201,185,151,.88));
+  border:1px solid rgba(255,248,228,.42);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.5),inset 0 -18px 38px rgba(91,72,43,.08);
+}
+.photo-window img{
+  width:100%;height:100%;object-fit:contain;object-position:center center;
+  filter:none;mix-blend-mode:multiply;
+}
+@media(max-width:760px){
+ .navbar nav{
+  gap:7px;padding:12px;border-radius:20px;
+  background:linear-gradient(145deg,rgba(222,210,184,.40),rgba(118,107,84,.32) 52%,rgba(235,225,202,.27));
+  border:1px solid rgba(255,246,224,.48);
+  box-shadow:0 22px 60px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.48),inset 0 -1px 0 rgba(255,255,255,.12);
+  backdrop-filter:blur(34px) saturate(165%);-webkit-backdrop-filter:blur(34px) saturate(165%);
+ }
+ .navbar nav a{
+  display:flex;align-items:center;min-height:43px;padding:11px 14px;
+  border-radius:12px;color:#fff8e9;text-decoration:none;
+  background:linear-gradient(120deg,rgba(255,255,255,.17),rgba(255,255,255,.075));
+  border:1px solid rgba(255,247,226,.18);
+  text-shadow:0 1px 3px rgba(25,20,13,.48);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.2);
+ }
+ .navbar nav a:hover,.navbar nav a:focus-visible{background:rgba(255,255,255,.24);color:#fff8e9}
+ .navbar nav .nav-cta{justify-content:center;margin-top:3px;background:linear-gradient(120deg,rgba(232,211,164,.28),rgba(255,255,255,.14));border:1px solid rgba(255,245,224,.38)}
+ .photo-window{background:linear-gradient(145deg,rgba(235,222,194,.96),rgba(201,185,151,.92))}
+}
