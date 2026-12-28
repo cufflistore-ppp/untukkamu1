@@ -1,19 +1,23 @@
-RAFYAN — PORTOFOLIO VERSI 4
+RAFYAN — PORTOFOLIO DIGITAL (V6)
 
-CARA MEMBUKA:
-1. Ekstrak file ZIP.
-2. Buka folder rafyan-portfolio-v3.
-3. Buka index.html menggunakan browser.
+CARA MENJALANKAN
+1. Ekstrak folder rafyan-portfolio-v4.
+2. Buka index.html di browser atau unggah seluruh folder ke hosting.
 
-PERBAIKAN VERSI 4:
-- Foto siluet yang baru dikirim dipakai sebagai foto profil.
-- Pola kotak-kotak pada latar gambar dihapus; hanya bentuk siluet hitam yang dipertahankan dengan transparansi.
-- Warna biru/ungu diganti dengan palet hangat: arang, krem, champagne, dan olive lembut.
-- Menu navigasi HP dibuat lebih transparan dengan efek Liquid Glass, pantulan, blur, dan kontras teks lebih jelas.
-- Foto menggunakan object-fit: contain agar tidak terpotong.
-- Dua kartu karya tetap berdampingan pada layar lebar dan tersusun satu kolom pada HP.
-- Tulisan dan elemen muncul bertahap ketika masuk ke layar saat digulir.
-- Bagian dukungan dan ikon sosial media tetap tersedia.
+IDENTITAS & IKON
+- Logo header/footer: assets/rafyan-logo.png
+- Ikon tab Chrome: favicon dan apple-touch-icon juga memakai file logo tersebut.
+- Foto profil siluet: assets/foto-rafyan.png
 
-CATATAN:
-Tautan sosial media dan email masih perlu diganti dengan alamat akun asli sebelum dipublikasikan.
+MENGATUR TAUTAN PROYEK (PENTING)
+Buka script.js, cari PROJECT_DESTINATIONS.
+Contoh membuka website/demo:
+  cuffli: { type: 'url', href: 'https://alamat-demo-kamu.com' }
+Contoh langsung mengunduh APK:
+  nailong: { type: 'download', href: 'assets/apk/nama-aplikasi.apk' }
+Buat folder assets/apk lalu masukkan APK ke dalamnya.
+Pengunjung tidak memilih website atau APK; tujuan ditentukan oleh pemilik portofolio lewat kode.
+Jika href masih kosong, kartu proyek belum diarahkan ke mana pun.
+
+GANTI AKUN SOSIAL MEDIA & EMAIL
+Edit href pada ikon di bagian #sosial dan alamat email pada bagian dukungan di index.html.

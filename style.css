@@ -54,3 +54,59 @@
  .navbar nav .nav-cta{justify-content:center;margin-top:3px;background:linear-gradient(120deg,rgba(232,211,164,.28),rgba(255,255,255,.14));border:1px solid rgba(255,245,224,.38)}
  .photo-window{background:linear-gradient(145deg,rgba(235,222,194,.96),rgba(201,185,151,.92))}
 }
+
+
+/* RAFYAN V6 — palet biru-krom dari logo resmi, foto terlihat, dan kartu proyek ringkas */
+:root{color-scheme:dark;--ice:#eaf7ff;--cyan:#51e7ff;--blue:#287bff;--deep:#06142d;--muted:#b9c9dc}
+body{background:#030916;color:#edf6ff}
+.background{background:radial-gradient(ellipse at 14% 8%,#102b62 0,transparent 40%),radial-gradient(ellipse at 88% 35%,#073d66 0,transparent 42%),radial-gradient(ellipse at 50% 100%,#101c4b 0,transparent 50%),#030916}
+.glow-one{background:#075bff}.glow-two{background:#00cfff}.glow-three{background:#234bff}
+.grid{background-image:linear-gradient(rgba(105,194,255,.23) 1px,transparent 1px),linear-gradient(90deg,rgba(105,194,255,.23) 1px,transparent 1px);opacity:.09}
+.glass{background:linear-gradient(135deg,rgba(107,174,255,.17),rgba(39,106,184,.075) 46%,rgba(115,228,255,.11));border-color:rgba(153,216,255,.32);box-shadow:0 18px 55px rgba(0,0,0,.35),inset 0 1px 0 rgba(226,247,255,.42),inset 0 -1px 0 rgba(111,190,255,.16);backdrop-filter:blur(26px) saturate(165%);-webkit-backdrop-filter:blur(26px) saturate(165%)}
+.navbar{background:linear-gradient(120deg,rgba(67,132,208,.24),rgba(16,45,87,.24) 55%,rgba(46,182,225,.16));border-color:rgba(177,225,255,.42)}
+.brand,.brand:visited,.brand:hover{color:#f1f9ff;text-decoration:none}.brand>span:last-child{color:#f1f9ff}.brand .dot{color:var(--cyan)}
+.brand-logo{display:block;width:42px;height:42px;object-fit:contain;filter:drop-shadow(0 0 10px rgba(0,158,255,.45))}
+.navbar nav a{color:#e5f4ff}.navbar nav a:hover,.navbar nav .nav-cta b{color:var(--cyan)}
+.menu-toggle span{background:#eaf8ff;box-shadow:0 0 9px rgba(76,207,255,.65)}
+.eyebrow{color:#c7e6ff}.eyebrow i,.available i{background:var(--cyan);box-shadow:0 0 13px var(--cyan)}
+.hero h1 span{background:linear-gradient(100deg,#f4fbff,#65eaff 48%,#438bff);background-clip:text;-webkit-background-clip:text;color:transparent}
+.hero-desc,.section-heading>p,.about-card p,.work-info p,.support-body p,.social-heading p{color:#b9c9dc}
+.button-main{background:linear-gradient(115deg,#dff8ff,#61dfff 52%,#4d8fff);color:#041326;box-shadow:0 10px 32px rgba(0,159,255,.24)}
+.button-text span,.hero-meta b,.section-kicker,.about-card .card-symbol,.work-type,.round-arrow,.work-footnote span,.social-icon{color:#8deaff}
+.photo-card{background:linear-gradient(145deg,rgba(102,176,238,.25),rgba(18,55,96,.28));border-color:rgba(180,230,255,.5);transform:none}
+.photo-window{height:365px;background:radial-gradient(ellipse at 50% 38%,rgba(211,247,255,.98),rgba(108,195,237,.94) 52%,rgba(38,104,165,.92));border:1px solid rgba(225,249,255,.8);box-shadow:inset 0 1px 0 rgba(255,255,255,.85),0 0 34px rgba(28,173,255,.2);}
+.photo-window img{width:100%;height:100%;object-fit:contain;object-position:center bottom;mix-blend-mode:multiply;filter:contrast(1.08)}
+.photo-caption small,.photo-top{color:#d4eaff}.monogram{color:#8deaff}.monogram span{color:#f4fbff}
+.orbit{border-color:rgba(103,206,255,.3)}
+.scroll-hint{color:#9bb8d5}.scroll-hint i{background:linear-gradient(90deg,var(--cyan),transparent)}
+.section-kicker i{background:rgba(138,207,255,.4)}.section-kicker small,.about-card>small{color:#8da9c6}
+.section-heading h2 em,.support-body h2 em,.social-heading h2 em{color:#75dfff}
+.about-card:hover,.work-card:hover,.social-icon:hover{border-color:rgba(81,231,255,.75)}
+.about-card .card-symbol{color:#73e6ff}
+/* Proyek dibuat seperti baris kartu ringkas, bukan poster besar. */
+.work-grid{gap:14px;align-items:stretch}
+.work-card{padding:9px;border-radius:17px;cursor:pointer;transition:transform .25s,border-color .25s,background .25s}
+.work-card:focus-visible{outline:2px solid var(--cyan);outline-offset:4px}
+.work-preview{height:112px;border-radius:11px}
+.preview-cuffli{background:radial-gradient(circle at 75% 20%,#1598c6,#123d75 55%,#07152e 100%)}
+.preview-nailong{background:radial-gradient(circle at 30% 15%,#4dbbdb,#154a83 52%,#07152e 100%)}
+.preview-top{top:10px;left:11px;right:11px;font-size:7px;color:#e9f8ff}
+.mock-store{height:69%;width:76%;transform:none;background:rgba(4,18,39,.68);border-color:rgba(180,233,255,.4)}
+.mock-nav{height:25px;padding:0 8px;gap:7px}.mock-nav b{font-size:8px}.mock-nav>span{font-size:5px}.mock-copy{padding:12px 13px}.mock-copy small{font-size:6px;color:#91eaff}.mock-copy strong{font-size:19px;margin-top:5px}.mock-chip{margin-top:7px;padding:4px 6px;font-size:5px;border-color:#63ddff;color:#dffaff}.mock-products{padding:0 13px;gap:5px}.mock-products i{height:19px;background:linear-gradient(145deg,#4bc8ed,#154b89);border-color:#8deaff55}
+.nd-showcase{width:130px;height:82px;border-color:#9cecff88;background:rgba(9,41,79,.35);box-shadow:inset 0 0 25px rgba(90,214,255,.15),0 12px 28px #0003}.nd-showcase strong{font-size:43px;color:#e7faff;text-shadow:0 0 18px #32cfff66}.nd-showcase strong span{color:#62eaff}.nd-showcase small{font-size:5px;margin-top:6px;color:#c8f4ff}.nd-orbit{inset:9px -9px;border-color:#7bdfff66}.nd-caption{bottom:-20px;font-size:5px;color:#bdefff}
+.work-info{padding:11px 5px 5px;gap:8px;align-items:center}.work-type{font-size:6px;color:#8feaff}.work-info h3{font-size:13px;margin:5px 0}.work-info p{font-size:9px;line-height:1.55}.round-arrow{flex-basis:29px;width:29px;height:29px;font-size:14px;border-color:#75dfff66}.work-tags{gap:5px;padding:5px}.work-tags span{padding:5px 7px;font-size:7px;border-color:#7acfff35;background:rgba(65,153,216,.1);color:#c9eaff}
+.work-footnote{color:#91a9c2;font-size:9px}
+.support-panel{background:linear-gradient(125deg,rgba(37,116,199,.23),rgba(255,255,255,.055) 50%,rgba(0,198,239,.12));border-color:rgba(135,215,255,.35)}
+.support-bottom{border-color:#8bcfff3b;color:#9eb9d4}
+.social-icon{color:#c8f6ff}.social-icon:hover{background:rgba(53,173,235,.2)}
+.footer{border-color:#80cfff38}.footer-motto,.footer>a:last-of-type,.footer small{color:#91a9c2}
+@media(max-width:760px){
+ .brand-logo{width:40px;height:40px}
+ .navbar nav{gap:7px;padding:12px;border-radius:20px;background:linear-gradient(145deg,rgba(44,116,190,.48),rgba(8,33,68,.56) 52%,rgba(23,153,196,.34));border:1px solid rgba(157,225,255,.55);box-shadow:0 22px 60px rgba(0,0,0,.48),inset 0 1px 0 rgba(224,248,255,.45),inset 0 -1px 0 rgba(88,194,255,.2);backdrop-filter:blur(34px) saturate(175%);-webkit-backdrop-filter:blur(34px) saturate(175%)}
+ .navbar nav a{display:flex;align-items:center;min-height:43px;padding:11px 14px;border-radius:12px;color:#f1faff;text-decoration:none;background:linear-gradient(120deg,rgba(160,220,255,.2),rgba(45,125,198,.13));border:1px solid rgba(181,231,255,.27);text-shadow:0 1px 5px rgba(0,12,30,.65);box-shadow:inset 0 1px 0 rgba(255,255,255,.2)}
+ .navbar nav a:hover,.navbar nav a:focus-visible{background:rgba(103,207,255,.25);color:#fff}
+ .navbar nav .nav-cta{justify-content:center;margin-top:3px;background:linear-gradient(120deg,rgba(83,207,255,.28),rgba(255,255,255,.12));border:1px solid rgba(161,231,255,.48)}
+ .hero-visual{height:430px;margin-top:12px}.photo-card{width:min(315px,78%)}.photo-window{height:300px}
+ .work-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.work-preview{height:92px}.work-card{padding:7px;border-radius:14px}.work-info{align-items:flex-start;padding:9px 3px 4px}.work-info h3{font-size:11px;line-height:1.25}.work-info p{font-size:8px;line-height:1.45}.round-arrow{width:25px;height:25px;flex-basis:25px;font-size:12px}.work-tags{gap:4px;padding:4px 2px}.work-tags span{font-size:6px;padding:4px 5px}.mock-copy{padding:10px 9px}.mock-copy strong{font-size:15px}.mock-products{padding:0 9px}.mock-products i{height:15px}.nd-showcase{width:105px;height:68px}.nd-showcase strong{font-size:35px}
+}
+@media(max-width:390px){.work-info p{font-size:7px}.work-type{font-size:5.5px}.work-info h3{font-size:10px}.work-tags span{font-size:5.5px}}
